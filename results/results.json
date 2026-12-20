@@ -1,0 +1,129 @@
+{
+  "Baseline (raw coords)": {
+    "acc": 0.5166666666666667,
+    "std": 0.06236095644623237,
+    "cm": [
+      [
+        1,
+        1,
+        2
+      ],
+      [
+        0,
+        4,
+        0
+      ],
+      [
+        1,
+        1,
+        2
+      ]
+    ],
+    "wrong": [
+      "bunt_03 → swing",
+      "bunt_04 → pitch",
+      "pitch_01 → bunt",
+      "pitch_03 → swing",
+      "pitch_04 → bunt"
+    ],
+    "per_class": {
+      "pitch": 0.25,
+      "swing": 1.0,
+      "bunt": 0.5
+    }
+  },
+  "E1 + hip/torso normalize": {
+    "acc": 0.7500000000000001,
+    "std": 0.09128709291752769,
+    "cm": [
+      [
+        2,
+        0,
+        2
+      ],
+      [
+        0,
+        4,
+        0
+      ],
+      [
+        1,
+        0,
+        3
+      ]
+    ],
+    "wrong": [
+      "bunt_01 → pitch",
+      "pitch_02 → bunt",
+      "pitch_04 → bunt"
+    ],
+    "per_class": {
+      "pitch": 0.5,
+      "swing": 1.0,
+      "bunt": 0.75
+    }
+  },
+  "E2 + velocity features": {
+    "acc": 0.6166666666666667,
+    "std": 0.1130388330520878,
+    "cm": [
+      [
+        1,
+        1,
+        2
+      ],
+      [
+        0,
+        3,
+        1
+      ],
+      [
+        1,
+        0,
+        3
+      ]
+    ],
+    "wrong": [
+      "bunt_01 → pitch",
+      "pitch_02 → bunt",
+      "pitch_03 → swing",
+      "pitch_04 → bunt",
+      "swing_03 → bunt"
+    ],
+    "per_class": {
+      "pitch": 0.25,
+      "swing": 0.75,
+      "bunt": 0.75
+    }
+  },
+  "E3 + mirror augmentation": {
+    "acc": 0.8,
+    "std": 0.04082482904638632,
+    "cm": [
+      [
+        2,
+        1,
+        1
+      ],
+      [
+        0,
+        4,
+        0
+      ],
+      [
+        0,
+        0,
+        4
+      ]
+    ],
+    "wrong": [
+      "pitch_03 → swing",
+      "pitch_04 → bunt"
+    ],
+    "per_class": {
+      "pitch": 0.5,
+      "swing": 1.0,
+      "bunt": 1.0
+    }
+  }
+}
